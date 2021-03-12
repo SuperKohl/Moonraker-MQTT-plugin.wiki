@@ -1,4 +1,4 @@
-<!-- TABLE OF CONTENTS -->
+<!-- ->ENGLISCH<-TABLE OF CONTENTS -->
 <details open="open">
   <summary>Table of Contents</summary>
   <ol>
@@ -15,7 +15,8 @@
     
   </ol>
 </details>
-<!-- Inhaltsverzeichnis -->
+
+<!-- ->DEUTSCH<-Inhaltsverzeichnis -->
 <details open="open">
   <summary>Inhaltsverzeichnis</summary>
   <ol>
