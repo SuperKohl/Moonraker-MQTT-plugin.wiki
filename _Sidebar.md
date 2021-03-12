@@ -1,6 +1,6 @@
 <!-- TABLE OF CONTENTS -->
 <details open="open">
-  <summary>-->ENGLISCH<--Table of Contents</summary>
+  <summary>(ENGLISCH)Table of Contents</summary>
   <ol>
     <li>
       <a href="#about-the-project">About The Project</a>
@@ -18,7 +18,7 @@
 
 <!-- Inhaltsverzeichnis -->
 <details open="open">
-  <summary>-->DEUTSCH<--Inhaltsverzeichnis</summary>
+  <summary>(DEUTSCH)Inhaltsverzeichnis</summary>
   <ol>
     <li>
       <a href="#Über-das-Projekt">Über das Projekt</a>
